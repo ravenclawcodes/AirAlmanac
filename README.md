@@ -407,7 +407,7 @@ not intended for medical, emergency, or legal decisions.
 
 ## 👤 Author
 
-Created by **Kunsh Bhatia**.
+Created by: Team airalmanacs(Asad,Shaurya,Rohan,Arpith)
 
 Repository:
 https://github.com/ravenclawcodes/AirAlmanac
