@@ -1,0 +1,13 @@
+Holidays_Festivals.ipynb
+Python_Notebooks
+Testing.ipynb
+__pycache__/
+*.py[cod]
+Project_Summery.txt
+Data_Preparation
+.venv/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
